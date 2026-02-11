@@ -10,6 +10,7 @@ print("Are you married? :", isMarried)
 
 #Data Structures - Multiple values stored in a single variable
 cars = ["Toyota", "Audi", "Volvo", "BMW"] #List - Ordered and changeable
+languages = ["Python", "Java", "C++"] #Array - Similar datatypes
 fruits = ("Mango", "Banana", "Apple", "Strawberry") #Tuple - Ordered and Unchangeable
 countries = {"Italy", "Germany", "France", "England"} #Set - Unordered and unchangeable
 student = {
@@ -17,7 +18,7 @@ student = {
     "age" : 18,
     "course" : "FullStack",
     "gender" : "Male",
-}
+} #Dictionary
 
 print(cars)
 print(fruits)
@@ -25,4 +26,5 @@ print(countries)
 print(student)
 print(student["firstname"])
 
-#Typecasting
+#Typecasting - Converting from one datatype to another
+print(int(temperature))
